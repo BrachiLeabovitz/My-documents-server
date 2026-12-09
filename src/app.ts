@@ -1,4 +1,5 @@
 import express from 'express';
+import path from 'node:path';
 import DbConn from './utils/db';
 import { validateUserId } from "./middlewares/user-id-middleware"
 import HistoryRepository from "./history/repository/history-repository"
@@ -22,6 +23,7 @@ async function App() : Promise<void> {
     const app = express();
 
     app.use(express.json())
+    app.use(express.static(path.resolve(process.cwd(), 'fronted')));
     app.use(validateUserId);
 
     const documentRepository = new DocumentRepository(dbConn)

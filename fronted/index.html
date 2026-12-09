@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Documents</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">M</div>
+        <strong>My Documents</strong>
+      </div>
+
+      <nav>
+        <button class="nav-item active" data-view="documents">Documents</button>
+        <button class="nav-item" data-view="history">History</button>
+      </nav>
+
+      <div class="user-card">
+        <label for="userId">User ID</label>
+        <input id="userId" type="text" value="brachi" autocomplete="off">
+      </div>
+    </aside>
+
+    <main>
+      <header>
+        <div>
+          <p class="eyebrow" id="pageEyebrow">All documents</p>
+          <h1 id="pageTitle">Documents</h1>
+        </div>
+        <button id="newDocumentButton" class="primary-button">+ New Document</button>
+        <button id="clearHistoryButton" class="danger-button hidden">Clear History</button>
+      </header>
+
+      <section id="documentsView">
+        <div class="toolbar">
+          <input id="searchInput" type="search" placeholder="Search by title, path, or author">
+          <select id="sortSelect" aria-label="Sort">
+            <option value="">No sorting</option>
+            <option value="title">By title</option>
+            <option value="author">By author</option>
+            <option value="path">By path</option>
+          </select>
+        </div>
+        <div id="documentGrid" class="document-grid"></div>
+      </section>
+
+      <section id="historyView" class="hidden">
+        <div class="toolbar history-toolbar">
+          <input id="historyPath" type="text" placeholder="Document path">
+          <input id="historyDocumentId" type="text" placeholder="Document ID">
+          <select id="historyType">
+            <option value="">All actions</option>
+            <option value="CREATE">Create</option>
+            <option value="UPDATE">Update</option>
+            <option value="DELETE">Delete</option>
+          </select>
+          <button id="applyHistoryFilters" class="secondary-button">Filter</button>
+        </div>
+        <div id="historyList" class="history-list"></div>
+        <div id="historyPager" class="pager"></div>
+      </section>
+    </main>
+
+    <dialog id="documentDialog">
+      <form id="documentForm" method="dialog">
+        <div class="dialog-header">
+          <h2 id="dialogTitle">New Document</h2>
+          <button type="button" id="closeDialog" class="icon-button" aria-label="Close">×</button>
+        </div>
+        <label>Title<input name="title" required></label>
+        <label>Path<input name="path" placeholder="/projects/alpha" required></label>
+        <label>Content<textarea name="content" rows="12" required></textarea></label>
+        <div class="dialog-actions">
+          <button type="button" id="cancelDocument" class="secondary-button">Cancel</button>
+          <button type="submit" class="primary-button">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>
