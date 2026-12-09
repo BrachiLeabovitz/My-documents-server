@@ -70,4 +70,4 @@ tsconfig.json
 
 ## API Testing
 
-Import `Documents Server API.postman_collection.json` into Postman to test document creation, queries, error handling (such as invalid JSON returning `400`), and PDF export[cite: 11, 12].
+Import `Documents Server API.postman_collection.json` into Postman to test document creation, queries, error handling (such as invalid JSON returning `400`), and PDF export.
