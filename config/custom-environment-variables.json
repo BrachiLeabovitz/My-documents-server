@@ -1,0 +1,16 @@
+{
+    "log" : {
+        "level" : "LOG_LEVEL"
+    },
+
+    "server" : {
+        "port" : "PORT" ,
+        "host" : "HOST"
+    },
+
+    "db" : {
+        "mongo_url" : "MONGO_URI",
+        "name": "DB_NAME"
+    }
+}
+

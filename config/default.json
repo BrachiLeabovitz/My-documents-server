@@ -1,0 +1,26 @@
+{
+    "log" : {
+        "level" : "info"
+    },
+
+    "server" : {
+        "port" : 3000 ,
+        "host" : "localhost"
+    },
+
+    "db" : {
+        "mongo_url" : "mongodb://127.0.0.1:27017/document_server",
+        "name": "myDocuments_db",
+        "collections": {
+            "documents": "documents",
+            "history": "history"
+        }
+    },
+    "history": {
+        "defaultPage": 1,
+        "defaultLimit": 10
+    }
+}
+
+
+
