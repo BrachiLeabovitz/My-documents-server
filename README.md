@@ -1,14 +1,14 @@
 # My Documents Server
 
-A Node.js, Express, and TypeScript backend API for managing documents, tracking operation history, exporting Hebrew PDF files via PDFKit, and handling errors centrally[cite: 11, 12, 15].
+A Node.js, Express, and TypeScript backend API for managing documents, tracking operation history, exporting Hebrew PDF files via PDFKit, and handling errors centrally.
 
 ## Features
 
-- **Documents API:** CRUD operations and query filtering for documents, with request validation and user context (`x-user-id`)[cite: 11, 12].
-- **Operation History:** Tracks actions performed across the application using middleware and dedicated history modules[cite: 12].
-- **Hebrew PDF Export:** Generates downloadable PDFs using `PDFKit` with the bundled `Rubik` font (`Rubik-Regular.ttf`), right alignment, and Hebrew word-order handling[cite: 11, 12].
-- **Centralized Error Handling:** Custom `AppError` hierarchy normalized inside `errorMiddleware`, including converting malformed JSON payloads (`SyntaxError`) into `400 Bad Request` responses[cite: 11, 12].
-- **Postman Collection:** Includes `Documents Server API.postman_collection.json` and environment configuration files under `config/` for end-to-end API testing[cite: 11, 12].
+- **Documents API:** CRUD operations and query filtering for documents, with request validation and user context (`x-user-id`).
+- **Operation History:** Tracks actions performed across the application using middleware and dedicated history modules.
+- **Hebrew PDF Export:** Generates downloadable PDFs using `PDFKit` with the bundled `Rubik` font (`Rubik-Regular.ttf`), right alignment, and Hebrew word-order handling.
+- **Centralized Error Handling:** Custom `AppError` hierarchy normalized inside `errorMiddleware`, including converting malformed JSON payloads (`SyntaxError`) into `400 Bad Request` responses.
+- **Postman Collection:** Includes `Documents Server API.postman_collection.json` and environment configuration files under `config/` for end-to-end API testing.
 
 ## Project Structure
 
@@ -65,8 +65,8 @@ tsconfig.json
    ```bash
    npm install
    ```
-2. Create a local `.env` file based on `.env.example` (`.env` is ignored by Git)[cite: 12, 13].
-3. Run the server according to the scripts defined in `package.json`[cite: 12].
+2. Create a local `.env` file based on `.env.example` (`.env` is ignored by Git).
+3. Run the server according to the scripts defined in `package.json`.
 
 ## API Testing
 
